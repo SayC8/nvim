@@ -3,8 +3,7 @@ require("options")
 require("keymaps")
 require("pack")
 
-pcall(vim.cmd.colorscheme, "kanagawa-dragon")
-
+pcall(vim.cmd.colorscheme, "everforest")
 
 
 -- Sync terminal bg with colorscheme to avoid mistmatch border

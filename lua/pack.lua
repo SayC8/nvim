@@ -2,7 +2,7 @@ vim.pack.add({
     -- COLORSCHEME
     { src = "https://github.com/rebelot/kanagawa.nvim" },
     { src = "https://github.com/Shatur/neovim-ayu.git" },
-
+    { src = "https://github.com/neanias/everforest-nvim.git" },
     -- LSP
     { src = "https://github.com/neovim/nvim-lspconfig" },
     { src = "https://github.com/mason-org/mason.nvim" },
